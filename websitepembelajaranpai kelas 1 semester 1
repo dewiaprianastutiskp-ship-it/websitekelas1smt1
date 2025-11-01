@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAI Kelas 1 SD - Materi, Game, & Video</title>
+    <!-- Memuat Tailwind CSS untuk styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Font Inter dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Memuat Phosphor Icons untuk ikon game -->
+    <script src="https://unpkg.com/phosphor-icons"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0fdfa; /* Teal 50 */
+        }
+        .materi-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .materi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        .game-button {
+            transition: background-color 0.3s, transform 0.1s;
+        }
+        .game-button:active {
+            transform: scale(0.98);
+        }
+        /* Custom scrollbar untuk video */
+        .video-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .video-container::-webkit-scrollbar-thumb {
+            background-color: #0d9488; /* Teal 600 */
+            border-radius: 4px;
+        }
+        .video-container::-webkit-scrollbar-track {
+            background: #e0f2f7; /* Cyan 100 */
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Header / Judul Utama -->
+    <header class="text-center mb-12 bg-white p-6 rounded-xl shadow-lg border-b-4 border-teal-600">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-teal-700 mb-2">Pendidikan Agama Islam (PAI)</h1>
+        <p class="text-xl text-gray-600 font-semibold">Kelas 1 SD Semester 1 | SDN 1 Ngares, Trenggalek</p>
+    </header>
+
+    <!-- Bagian Materi Ajar -->
+    <section id="materi" class="mb-16">
+        <h2 class="text-3xl font-bold text-teal-800 mb-6 border-l-4 border-teal-500 pl-4">📚 Materi Ajar</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Materi 1: Aku Cinta Al-Qur'an -->
+            <div class="materi-card bg-white p-6 rounded-xl shadow-md border-t-4 border-blue-500">
+                <h3 class="text-2xl font-semibold text-blue-700 mb-3">1. Aku Cinta Al-Qur’an</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    Al-Qur'an adalah kitab suci kita, pedoman hidup umat Islam. Kita harus senang membacanya, walaupun baru belajar huruf-huruf hijaiyah. Membaca Al-Qur'an akan mendatangkan pahala. Mari kita mulai mengenal huruf-huruf hijaiyah seperti Alif, Ba', Ta'.
+                </p>
+                <button onclick="showMessage('Semangat belajar iqro!')" class="mt-4 text-blue-500 hover:text-blue-700 font-medium">Baca Selengkapnya →</button>
+            </div>
+
+            <!-- Materi 2: Mengenal Rukun Iman -->
+            <div class="materi-card bg-white p-6 rounded-xl shadow-md border-t-4 border-red-500">
+                <h3 class="text-2xl font-semibold text-red-700 mb-3">2. Mengenal Rukun Iman</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    Rukun Iman ada 6 (enam): 1. Iman kepada Allah SWT, 2. Iman kepada Malaikat-Nya, 3. Iman kepada Kitab-Nya, 4. Iman kepada Nabi dan Rasul-Nya, 5. Iman kepada Hari Akhir, dan 6. Iman kepada Qada dan Qadar. Percaya kepada rukun iman membuat hati kita tenang.
+                </p>
+                <button onclick="showMessage('Hafalkan 6 Rukun Iman!')" class="mt-4 text-red-500 hover:text-red-700 font-medium">Baca Selengkapnya →</button>
+            </div>
+
+            <!-- Materi 3: Aku Suka Membaca Basmalah dan Hamdalah -->
+            <div class="materi-card bg-white p-6 rounded-xl shadow-md border-t-4 border-green-500">
+                <h3 class="text-2xl font-semibold text-green-700 mb-3">3. Basmalah & Hamdalah</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    Kita mengucapkan **Basmalah** (*Bismillāhirraḥmānirraḥīm*) sebelum melakukan kebaikan (seperti makan dan belajar). Kita mengucapkan **Hamdalah** (*Alḥamdulillāh*) setelah selesai melakukan kebaikan. Keduanya adalah ucapan syukur kepada Allah.
+                </p>
+                <button onclick="showMessage('Jangan lupa Basmalah sebelum mulai, Hamdalah setelah selesai!')" class="mt-4 text-green-500 hover:text-green-700 font-medium">Baca Selengkapnya →</button>
+            </div>
+
+            <!-- Materi 4: Mengerti Rukun Islam -->
+            <div class="materi-card bg-white p-6 rounded-xl shadow-md border-t-4 border-yellow-500">
+                <h3 class="text-2xl font-semibold text-yellow-700 mb-3">4. Mengerti Rukun Islam</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    Rukun Islam ada 5 (lima): 1. Mengucapkan dua kalimat Syahadat, 2. Melaksanakan Salat, 3. Menunaikan Zakat, 4. Berpuasa di bulan Ramadhan, 5. Menunaikan Haji (bagi yang mampu). Rukun Islam adalah tiang agama kita.
+                </p>
+                <button onclick="showMessage('Rukun Islam adalah 5 pondasi!')" class="mt-4 text-yellow-500 hover:text-yellow-700 font-medium">Baca Selengkapnya →</button>
+            </div>
+
+            <!-- Materi 5: Nabi dan Rasul Panutanku -->
+            <div class="materi-card bg-white p-6 rounded-xl shadow-md border-t-4 border-purple-500">
+                <h3 class="text-2xl font-semibold text-purple-700 mb-3">5. Nabi dan Rasul Panutanku</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    Nabi dan Rasul adalah utusan Allah SWT yang menyampaikan ajaran kebenaran. Mereka adalah contoh terbaik bagi kita. Kita mengenal Nabi Adam, Nabi Nuh, Nabi Ibrahim, hingga Nabi Muhammad SAW, panutan kita semua.
+                </p>
+                <button onclick="showMessage('Tiru akhlak mulia Nabi Muhammad SAW!')" class="mt-4 text-purple-500 hover:text-purple-700 font-medium">Baca Selengkapnya →</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Bagian Game Edukasi Sederhana -->
+    <section id="game" class="mb-16 p-6 bg-teal-100 rounded-xl shadow-lg">
+        <h2 class="text-3xl font-bold text-teal-800 mb-6 border-l-4 border-teal-500 pl-4">🎮 Game Edukasi: Tebak Rukun</h2>
+        
+        <div id="game-area" class="bg-white p-6 rounded-lg shadow-inner text-center">
+            <p class="text-xl font-medium text-gray-800 mb-4" id="game-pertanyaan">Klik 'Mulai Game' untuk bermain!</p>
+            <div id="game-pilihan" class="flex justify-center space-x-4 mb-6">
+                <!-- Pilihan Jawaban akan muncul di sini -->
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button id="mulai-game-btn" onclick="mulaiGame()" class="game-button bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-6 rounded-full shadow-md flex items-center justify-center">
+                    <i class="ph-play-fill mr-2 text-xl"></i> Mulai Game
+                </button>
+                <button id="next-question-btn" onclick="nextQuestion()" class="hidden game-button bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full shadow-md flex items-center justify-center">
+                    <i class="ph-arrow-right-bold mr-2 text-xl"></i> Soal Selanjutnya
+                </button>
+            </div>
+            <p id="game-feedback" class="mt-4 text-lg font-semibold h-6"></p>
+        </div>
+        
+    </section>
+
+    <!-- Bagian Video Pembelajaran -->
+    <section id="video" class="mb-16">
+        <h2 class="text-3xl font-bold text-teal-800 mb-6 border-l-4 border-teal-500 pl-4">🎥 Video Pembelajaran</h2>
+        <p class="text-gray-600 mb-4">Geser ke kanan untuk melihat video lainnya. Gunakan mode layar penuh (fullscreen) untuk pengalaman terbaik!</p>
+        
+        <!-- Kontainer Video dengan overflow-x: auto (Horizontal Scroll) -->
+        <div class="video-container flex overflow-x-auto space-x-6 pb-4">
+            
+            <!-- Video 1: Belajar Huruf Hijaiyah (Aku Cinta Al-Qur'an) -->
+            <div class="flex-shrink-0 w-80 md:w-96 bg-white p-4 rounded-xl shadow-md border border-gray-200">
+                <iframe 
+                    class="w-full aspect-video rounded-lg" 
+                    src="https://www.youtube.com/embed/7Yw32XlK5E4" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <p class="mt-3 text-lg font-semibold text-gray-700">Video 1: Mengenal Huruf Hijaiyah</p>
+            </div>
+
+            <!-- Video 2: Lagu Rukun Iman -->
+            <div class="flex-shrink-0 w-80 md:w-96 bg-white p-4 rounded-xl shadow-md border border-gray-200">
+                <iframe 
+                    class="w-full aspect-video rounded-lg" 
+                    src="https://www.youtube.com/embed/yQG3m3L7xXQ" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <p class="mt-3 text-lg font-semibold text-gray-700">Video 2: 6 Rukun Iman (Lagu Anak)</p>
+            </div>
+
+            <!-- Video 3: Manfaat Basmalah dan Hamdalah -->
+            <div class="flex-shrink-0 w-80 md:w-96 bg-white p-4 rounded-xl shadow-md border border-gray-200">
+                <iframe 
+                    class="w-full aspect-video rounded-lg" 
+                    src="https://www.youtube.com/embed/0Xz8-K6C2s0" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <p class="mt-3 text-lg font-semibold text-gray-700">Video 3: Basmalah dan Hamdalah</p>
+            </div>
+            
+            <!-- Video 4: 5 Rukun Islam -->
+            <div class="flex-shrink-0 w-80 md:w-96 bg-white p-4 rounded-xl shadow-md border border-gray-200">
+                <iframe 
+                    class="w-full aspect-video rounded-lg" 
+                    src="https://www.youtube.com/embed/9G3XgL_dYJ0" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <p class="mt-3 text-lg font-semibold text-gray-700">Video 4: 5 Rukun Islam (Animasi)</p>
+            </div>
+            
+            <!-- Video 5: Kisah Nabi Muhammad SAW -->
+            <div class="flex-shrink-0 w-80 md:w-96 bg-white p-4 rounded-xl shadow-md border border-gray-200">
+                <iframe 
+                    class="w-full aspect-video rounded-lg" 
+                    src="https://www.youtube.com/embed/MhY9o7bJ0tU" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <p class="mt-3 text-lg font-semibold text-gray-700">Video 5: Kisah Nabi Muhammad SAW</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal/Message Box (Pengganti Alert) -->
+    <div id="message-box" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden items-center justify-center p-4">
+        <div class="bg-white p-6 rounded-xl shadow-2xl max-w-sm w-full text-center transform scale-95 transition-transform duration-300">
+            <h3 class="text-xl font-bold text-teal-600 mb-4">Informasi</h3>
+            <p id="message-text" class="text-gray-700 mb-6"></p>
+            <button onclick="hideMessage()" class="game-button bg-teal-500 hover:bg-teal-600 text-white font-semibold py-2 px-4 rounded-lg">Oke</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-12 py-4 border-t border-teal-200 text-gray-500">
+        <p>Dibuat untuk Pembelajaran PAI Kelas 1 SD.</p>
+        <p>Tutor Gemini Academy 2025.</p>
+    </footer>
+
+    <script>
+        // --- LOGIC GLOBAL ---
+        function showMessage(message) {
+            document.getElementById('message-text').innerText = message;
+            document.getElementById('message-box').classList.remove('hidden');
+            document.getElementById('message-box').classList.add('flex');
+        }
+
+        function hideMessage() {
+            document.getElementById('message-box').classList.add('hidden');
+            document.getElementById('message-box').classList.remove('flex');
+        }
+
+        // --- LOGIC GAME TEBAK RUKUN ---
+        const questions = [
+            {
+                q: "Rukun Islam yang pertama adalah...",
+                a: "Syahadat",
+                options: ["Salat", "Zakat", "Syahadat", "Puasa"],
+                topic: "Rukun Islam"
+            },
+            {
+                q: "Ucapan yang dibaca sebelum makan adalah...",
+                a: "Basmalah",
+                options: ["Hamdalah", "Takbir", "Basmalah", "Tahlil"],
+                topic: "Basmalah & Hamdalah"
+            },
+            {
+                q: "Nabi yang menjadi panutan kita adalah...",
+                a: "Nabi Muhammad SAW",
+                options: ["Nabi Adam", "Nabi Isa", "Nabi Musa", "Nabi Muhammad SAW"],
+                topic: "Nabi dan Rasul"
+            },
+            {
+                q: "Kitab suci umat Islam yang harus kita cintai adalah...",
+                a: "Al-Qur'an",
+                options: ["Injil", "Taurat", "Zabur", "Al-Qur'an"],
+                topic: "Al-Qur'an"
+            },
+            {
+                q: "Berapa jumlah Rukun Iman?",
+                a: "6",
+                options: ["3", "4", "5", "6"],
+                topic: "Rukun Iman"
+            }
+        ];
+
+        let currentQuestionIndex = -1;
+        let score = 0;
+
+        // Fungsi untuk mengacak array (Fisher-Yates Shuffle)
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+        }
+
+        function mulaiGame() {
+            score = 0;
+            currentQuestionIndex = 0;
+            shuffleArray(questions);
+            document.getElementById('mulai-game-btn').classList.add('hidden');
+            document.getElementById('next-question-btn').classList.remove('hidden');
+            document.getElementById('game-feedback').innerText = `Skor: ${score}`;
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            if (currentQuestionIndex >= questions.length) {
+                document.getElementById('game-pertanyaan').innerText = `🎉 Selamat! Game Selesai. Skor Akhir Anda: ${score}/${questions.length}`;
+                document.getElementById('game-pilihan').innerHTML = '';
+                document.getElementById('next-question-btn').classList.add('hidden');
+                document.getElementById('mulai-game-btn').classList.remove('hidden');
+                showMessage(`Hebat! Anda menyelesaikan game dengan skor ${score} dari ${questions.length}. Mari ulangi!`);
+                return;
+            }
+
+            const q = questions[currentQuestionIndex];
+            document.getElementById('game-pertanyaan').innerText = `${q.q} (Materi: ${q.topic})`;
+            const pilihanContainer = document.getElementById('game-pilihan');
+            pilihanContainer.innerHTML = '';
+            
+            // Acak urutan opsi jawaban
+            const shuffledOptions = [...q.options];
+            shuffleArray(shuffledOptions);
+
+            shuffledOptions.forEach(option => {
+                const button = document.createElement('button');
+                button.innerText = option;
+                button.className = 'jawaban-btn game-button bg-cyan-600 hover:bg-cyan-700 text-white font-semibold py-2 px-4 rounded-lg shadow-md';
+                button.onclick = () => checkAnswer(option);
+                pilihanContainer.appendChild(button);
+            });
+            
+            document.getElementById('next-question-btn').style.pointerEvents = 'none';
+            document.getElementById('next-question-btn').classList.add('opacity-50');
+        }
+
+        function checkAnswer(selectedOption) {
+            const q = questions[currentQuestionIndex];
+            const feedbackElement = document.getElementById('game-feedback');
+            
+            // Non-aktifkan semua tombol setelah memilih
+            document.querySelectorAll('.jawaban-btn').forEach(btn => {
+                btn.onclick = null;
+                btn.classList.remove('bg-cyan-600', 'hover:bg-cyan-700', 'bg-red-500', 'bg-green-500');
+                btn.classList.add('opacity-70');
+            });
+
+            if (selectedOption === q.a) {
+                score++;
+                feedbackElement.innerText = "Jawaban Benar! 👍";
+                feedbackElement.classList.remove('text-red-500');
+                feedbackElement.classList.add('text-green-600');
+                
+                // Tandai jawaban benar
+                document.querySelectorAll('.jawaban-btn').forEach(btn => {
+                    if (btn.innerText === q.a) {
+                        btn.classList.remove('opacity-70');
+                        btn.classList.add('bg-green-500', 'font-bold');
+                    }
+                });
+            } else {
+                feedbackElement.innerText = `Jawaban Salah. Jawaban yang benar adalah: ${q.a} 😔`;
+                feedbackElement.classList.remove('text-green-600');
+                feedbackElement.classList.add('text-red-500');
+                
+                // Tandai jawaban salah dan jawaban yang benar
+                document.querySelectorAll('.jawaban-btn').forEach(btn => {
+                    if (btn.innerText === selectedOption) {
+                        btn.classList.add('bg-red-500');
+                    }
+                    if (btn.innerText === q.a) {
+                        btn.classList.remove('opacity-70');
+                        btn.classList.add('bg-green-500', 'font-bold');
+                    }
+                });
+            }
+
+            document.getElementById('game-feedback').innerText += ` | Skor: ${score}`;
+            
+            // Aktifkan tombol next
+            document.getElementById('next-question-btn').style.pointerEvents = 'auto';
+            document.getElementById('next-question-btn').classList.remove('opacity-50');
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            document.getElementById('game-feedback').innerText = `Skor: ${score}`;
+            document.getElementById('game-feedback').classList.remove('text-red-500', 'text-green-600');
+            loadQuestion();
+        }
+
+        // Mulai Game saat halaman dimuat
+        window.onload = function() {
+            // Logika onload untuk memastikan game siap
+        };
+
+    </script>
+</body>
+</html>
+
